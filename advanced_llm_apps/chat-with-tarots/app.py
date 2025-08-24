@@ -8,6 +8,8 @@ from PIL import Image
 
 
 
+import utils.transport
+import utils.session
 # --- Load the dataset ---
 csv_file_path = 'data/tarots.csv'
 try:
